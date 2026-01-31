@@ -850,17 +850,6 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 👨‍💻 Author
-
-**Your Name**
-
-* 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
-* 💼 LinkedIn: [@yourprofile](https://www.linkedin.com/in/yourprofile)
-* 📧 Email: your.email@example.com
-* 🐙 GitHub: [@yourusername](https://github.com/yourusername)
-
----
-
 ## 🙏 Acknowledgments
 
 * **Nmap.org** - For providing scanme.nmap.org as a legal testing target
