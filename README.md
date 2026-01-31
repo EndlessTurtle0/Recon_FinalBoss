@@ -891,14 +891,3 @@ This tool is provided "as is" without warranty of any kind. The authors are not 
 **Made with 💻 and ☕ for the InfoSec community**
 
 ---
-
-## 📞 Support & Contact
-
-For questions, suggestions, or collaboration opportunities:
-
-* 📧 Email: support@example.com
-* 💬 Discord: [Join our server](https://discord.gg/example)
-* 🐦 Twitter: [@yourtwitterhandle](https://twitter.com/yourtwitterhandle)
-* 📝 Issues: [GitHub Issues](https://github.com/yourusername/advanced-recon-tool/issues)
-
----
